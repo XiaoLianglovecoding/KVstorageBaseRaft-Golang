@@ -1,0 +1,5 @@
+.gocache/
+data/
+*.test
+coverage.out
+cluster.json
